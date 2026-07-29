@@ -1,0 +1,109 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #E8F5BD !important;
+    color: #1A2E05 !important;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+/* Cream Pastel Canvas (#E8F5BD Background) */
+.bg-clinical-stealth {
+  background-color: #E8F5BD !important;
+  background-image: 
+    radial-gradient(at 0% 0%, rgba(42, 74, 10, 0.04) 0px, transparent 50%),
+    radial-gradient(at 100% 0%, rgba(59, 102, 14, 0.04) 0px, transparent 50%),
+    linear-gradient(to right, rgba(203, 221, 139, 0.5) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(203, 221, 139, 0.5) 1px, transparent 1px) !important;
+  background-size: 100% 100%, 100% 100%, 32px 32px, 32px 32px;
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #E8F5BD;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #CBDD8B;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #2A4A0A;
+}
+
+/* Cream Pastel Card Surface (#F4FCD9 / #FFFFFF) */
+.stealth-card {
+  background-color: #F4FCD9 !important;
+  border: 1px solid #CBDD8B !important;
+  border-radius: 1.25rem;
+  box-shadow: 0 4px 20px -2px rgba(26, 46, 5, 0.06) !important;
+}
+
+.stealth-card-interactive {
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.stealth-card-interactive:hover {
+  transform: translateY(-2px);
+  border-color: #3B660E !important;
+  box-shadow: 0 12px 28px -5px rgba(42, 74, 10, 0.14) !important;
+}
+
+/* Deep Forest Primary Action Button */
+.btn-electric-teal {
+  background: linear-gradient(135deg, #1A2E05 0%, #2A4A0A 50%, #3B660E 100%) !important;
+  color: #ffffff !important;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  box-shadow: 0 4px 14px -3px rgba(26, 46, 5, 0.35) !important;
+  transition: all 0.25s ease;
+}
+
+.btn-electric-teal:hover {
+  background: linear-gradient(135deg, #0F1C02 0%, #1A2E05 100%) !important;
+  box-shadow: 0 8px 22px -4px rgba(26, 46, 5, 0.5) !important;
+  transform: translateY(-1px);
+}
+
+/* High-Visibility Lead Tier Badges */
+.badge-tier1-teal {
+  background-color: #C1E995 !important;
+  border: 1px solid #99D15D !important;
+  color: #0F1C02 !important;
+  font-weight: 900 !important;
+}
+
+.badge-tier2-amber {
+  background-color: #FEF08A !important;
+  border: 1px solid #FDE047 !important;
+  color: #713F12 !important;
+  font-weight: 900 !important;
+}
+
+.badge-tier3-gray {
+  background-color: #CBDD8B !important;
+  border: 1px solid #B4CB6E !important;
+  color: #1A2E05 !important;
+  font-weight: 900 !important;
+}
+
+/* Recharts Custom Tooltip Styling */
+.recharts-default-tooltip {
+  background-color: #F4FCD9 !important;
+  border: 1px solid #CBDD8B !important;
+  border-radius: 14px !important;
+  box-shadow: 0 12px 30px -5px rgba(26, 46, 5, 0.15) !important;
+  color: #1A2E05 !important;
+  padding: 12px 16px !important;
+}

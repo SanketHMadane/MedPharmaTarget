@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+server/node_modules/
+client/node_modules/
+
+# Build artifacts
+dist/
+client/dist/
+build/
+
+# Environment variables
+.env
+server/.env
+client/.env
+
+# IDE & OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# System generated logs & scratch
+.system_generated/
+scratch/
+*.log
+*.csv
