@@ -144,7 +144,3 @@ flowchart TD
    - Set `MONGODB_URI`, `GROQ_API_KEY`, and `NODE_ENV=production`.
 
 ---
-
-## 📝 License
-
-This project is open-source and available under the [ISC License](LICENSE).
